@@ -26,6 +26,32 @@
         "NVDA": 0.376
       },
       "recorded_at": "2026-10-20T14:06:32Z"
+    },
+    {
+      "date": "2026-12-01",
+      "reason": "quarterly rebalance",
+      "picks": [
+        "MU",
+        "SMCI",
+        "ASML",
+        "TXN",
+        "STX"
+      ],
+      "entry_prices": {
+        "MU": 731.58,
+        "SMCI": 25.63,
+        "ASML": 1332.5,
+        "TXN": 295.0,
+        "STX": 593.65
+      },
+      "scores": {
+        "MU": 1.03,
+        "SMCI": 0.968,
+        "ASML": 0.886,
+        "TXN": 0.399,
+        "STX": 0.344
+      },
+      "recorded_at": "2026-12-03T17:14:48Z"
     }
   ]
 }
