@@ -82,7 +82,12 @@ def test_demo_and_card():
     again = streak_edge.build(d["backtest"]["quarters"])                 # from the rounded copy in data.json
     for g in ("stayers", "new"):
         assert r[g]["n"] == again[g]["n"] and r[g]["avg_excess"] == pytest.approx(again[g]["avg_excess"], abs=1e-4)
-    assert r["stayers"]["n"] + r["new"]["n"] == sum(len(q["picks"]) for q in d["backtest"]["quarters"][1:] if q.get("universe") is not None)
+    # every pick with a known return is classified. (The test runs on the LAST run's data.json, so it
+    # must not fail on an old file with a missing return; test_missing_price_keeps_pick_returns
+    # makes sure new runs never produce one.)
+    known = sum(1 for q in d["backtest"]["quarters"][1:] if q.get("universe") is not None
+                for t in q["picks"] if (q.get("pick_returns") or {}).get(t) is not None)
+    assert r["stayers"]["n"] + r["new"]["n"] == known
     assert 'id="streak-card" hidden' in HTML and "renderStreakEdge();" in HTML and "<dt>Streak effect</dt>" in HTML
     fn = re.search(r"function renderStreakEdge\(\).*?\n}\n", HTML, re.S).group(0)
     assert "textContent = K.read" in fn and "card.hidden = !(K" in fn

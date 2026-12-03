@@ -249,6 +249,27 @@ def test_attribution_sums_to_quarter_return():
     assert {g["group"] for g in a["groups"]} <= {"A", "B"}
 
 
+def test_missing_price_keeps_pick_returns():
+    """A pick with no price on a quarter's last day still gets a return (its last known price).
+    In Nov 2026 DELL's return came out NaN, the Streak card skipped it, and CI failed for 2 weeks."""
+    from backtest import run_backtest
+    all_series, px, bench = _data()
+    _, clean, _ = run_backtest(all_series, px, bench, TICKERS, "2015-03-01")
+    for q in clean[:-1]:                              # no gaps: same as end price / start price - 1
+        for t, r in q["pick_returns"].items():
+            assert r == pytest.approx(px.loc[q["end"], t] / px.loc[q["date"], t] - 1, abs=1e-12)
+    q = clean[-2]                                     # blank one pick's price on that quarter's last day
+    t = q["picks"][0]
+    px2 = px.copy()
+    px2.loc[q["end"], t] = np.nan
+    _, quarters, _ = run_backtest(all_series, px2, bench, TICKERS, "2015-03-01")
+    for qq in quarters:
+        assert all(np.isfinite(v) for v in qq["pick_returns"].values()), qq["date"]
+    day_before = px.index[px.index.get_loc(pd.Timestamp(q["end"])) - 1]
+    got = next(qq for qq in quarters if qq["date"] == q["date"])["pick_returns"][t]
+    assert got == pytest.approx(px.loc[day_before, t] / px.loc[q["date"], t] - 1)
+
+
 def test_buffer_sell_rule():
     import robustness
     from config import FACTORS
