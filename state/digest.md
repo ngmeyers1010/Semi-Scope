@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-03
 
 ## Since last run
-- Since Nov 19: TXN entered the top 5; STX left the top 5; AMD rose #22 → #21; AAPL rose #21 → #20; NVDA fell #9 → #11; AMZN rose #22 → #18; GOOGL rose #27 → #26; SHEL fell #14 → #15; IONQ fell #7 → #9; BE fell #14 → #15; your P&L +$1,045; paper portfolio +6.5 pts.
+- Since Nov 19: TXN entered the top 5; STX left the top 5; AMD rose #22 → #21; AAPL rose #21 → #20; NVDA fell #9 → #11; AMZN rose #22 → #18; GOOGL rose #27 → #26; SHEL fell #14 → #15; IONQ fell #7 → #9; BE fell #14 → #15; your P&L +$979; paper portfolio +5.4 pts.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
@@ -12,7 +12,7 @@
 - No changes since the last update.
 
 ## What could $1,000 become? (backtest replayed)
-- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,789 to $15,747 after 5 years in 8 of 10 replays (middle: $6,163). After 1 year it was below $1,000 in 8% of replays, and it beat SPY over 5 years in 99%. The worst 1 in 20 replays fell 35% or more at some point. This replays the past; it is not a forecast.
+- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,785 to $15,738 after 5 years in 8 of 10 replays (middle: $6,140). After 1 year it was below $1,000 in 8% of replays, and it beat SPY over 5 years in 99%. The worst 1 in 20 replays fell 35% or more at some point. This replays the past; it is not a forecast.
 
 ## Drawdowns (backtest)
 - The worst drop (−53%, 2024-06 to 2025-04) took 15 months to get back to the old high; SOXX fell 41% in the same stretch and took 14 months. It spent 32% of all days more than 10% below its previous high.
@@ -31,7 +31,7 @@
 - Next rebalance ≈Mar 1 (in 88 days). If it were today: sell STX; buy AVGO; 1 of 5 change (20% of the portfolio, ~0.04% cost).
 
 ## Group leadership
-- Analog/Power leading (+22% vs SOXX over 3 months), Memory/Storage lagging (-10%); the model's top 10 is 30% Systems.
+- Analog/Power leading (+23% vs SOXX over 3 months), Memory/Storage lagging (-12%); the model's top 10 is 30% Systems.
 
 ## Your stocks
 - MU: Top pick (#1/29)
@@ -49,12 +49,12 @@
 - PACS: Above median (≈#12/29)
 - RVII: Not ranked (unranked)
 - STDN: Not ranked (unranked)
-- AAPL: P/S 10.5x, 96th percentile of its 5-yr range (near its priciest).
-- NVDA: P/S 12.1x, 5th percentile of its 5-yr range (near its cheapest).
-- IONQ: P/S 38.9x, 3rd percentile of its 5-yr range (near its cheapest).
+- AAPL: P/S 10.5x, 97th percentile of its 5-yr range (near its priciest).
+- NVDA: P/S 12.0x, 4th percentile of its 5-yr range (near its cheapest).
+- IONQ: P/S 39.4x, 3rd percentile of its 5-yr range (near its cheapest).
 
 ## Paper portfolio (the real test)
-- Since 2026-10-20: -18.8% vs S&P 500 -3.7% → behind by 15.0 pts
+- Since 2026-10-20: -19.9% vs S&P 500 -3.9% → behind by 16.0 pts
 
 ## Is the edge real?
 - Statistically strong: backtest (in-sample) beat SPY by +6.8%/quarter over 60 quarters, t = 3.7.
