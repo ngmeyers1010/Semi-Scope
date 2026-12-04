@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-03
 
 ## Since last run
-- Since Nov 19: TXN entered the top 5; STX left the top 5; AMD rose #22 → #21; AAPL rose #21 → #20; NVDA fell #9 → #11; AMZN rose #22 → #18; GOOGL rose #27 → #26; SHEL fell #14 → #15; IONQ fell #7 → #9; BE fell #14 → #15; your P&L +$979; paper portfolio +5.4 pts.
+- Since Nov 19: TXN entered the top 5; STX left the top 5; AMD rose #22 → #21; AAPL rose #21 → #20; NVDA fell #9 → #11; AMZN rose #22 → #18; GOOGL rose #27 → #26; SHEL fell #14 → #15; IONQ fell #7 → #9; BE fell #14 → #15; your P&L +$982; paper portfolio +5.4 pts.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
