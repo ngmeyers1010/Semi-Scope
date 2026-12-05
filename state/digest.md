@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-04
 
 ## Since last run
-- Since Dec 3: AMD fell #21 → #22; AAPL rose #20 → #18; GOOGL rose #26 → #23; SHEL rose #15 → #14; HCA rose #12 → #10; HD rose #17 → #16; IONQ fell #9 → #10; BE rose #15 → #14; your P&L −$545; paper portfolio −3.8 pts; 4 new alerts.
+- Up to date: nothing new since Dec 4.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
