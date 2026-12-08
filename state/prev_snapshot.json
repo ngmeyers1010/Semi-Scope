@@ -1,29 +1,29 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "top": [
-  "MU",
   "SMCI",
+  "MU",
   "ASML",
   "AVGO",
-  "TXN"
+  "ANET"
  ],
  "ranks": {
-  "MU": 1,
+  "MU": 2,
   "AMD": 22,
   "AAPL": 18,
   "ASML": 3,
-  "NVDA": 11,
-  "AMZN": 18,
-  "GOOGL": 23,
+  "NVDA": 9,
+  "AMZN": 19,
+  "GOOGL": 24,
   "SHEL": 14,
-  "HCA": 10,
-  "HD": 16,
-  "IONQ": 10,
+  "HCA": 11,
+  "HD": 17,
+  "IONQ": 7,
   "BE": 14,
-  "PACS": 12
+  "PACS": 11
  },
  "price_only": [],
- "pnl": -1534.14036,
- "paper": -0.23722,
- "alerts": 33
+ "pnl": -1907.77489,
+ "paper": -0.26874,
+ "alerts": 36
 }
