@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-07
 
 ## Since last run
-- Since Dec 4: ANET entered the top 5; TXN left the top 5; MU fell #1 → #2; NVDA rose #11 → #9; AMZN fell #18 → #19; GOOGL fell #23 → #24; HCA fell #10 → #11; HD fell #16 → #17; IONQ rose #10 → #7; PACS rose #12 → #11; your P&L −$374; paper portfolio −3.2 pts; 3 new alerts.
+- Up to date: nothing new since Dec 7.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
@@ -9,12 +9,7 @@
 
 ## Top 5 right now
 - SMCI (+1.03), MU (+1.01), ASML (+0.83), AVGO (+0.41), ANET (+0.38)
-- ANET entered the top 5 — because: Price momentum +1.8% → +12.2% (+0.04); Gross-margin change YoY -1.0% → -1.0% (+0.00)
-- TXN left the top 5 — because: Price momentum -3.4% → -2.9% (-0.02); Revenue acceleration +4.9% → +4.9% (+0.00)
-
-## Biggest score moves since 2026-12-04
-- HPQ -0.19 (#7 → #12): spread out: Inventory-days change YoY +5d → +18d (-0.08); Revenue acceleration +3.5% → -3.2% (-0.06).
-- Each number is that stat's share of the score change; the shares add up to the total.
+- No changes since the last update.
 
 ## What could $1,000 become? (backtest replayed)
 - Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,762 to $15,651 after 5 years in 8 of 10 replays (middle: $6,093). After 1 year it was below $1,000 in 8% of replays, and it beat SPY over 5 years in 99%. The worst 1 in 20 replays fell 37% or more at some point. This replays the past; it is not a forecast.
