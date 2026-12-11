@@ -940,5 +940,15 @@
   "mode": "live",
   "kind": null,
   "run_id": "48517745024"
+ },
+ {
+  "when": "2026-12-11 07:20 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48735375319"
  }
 ]
