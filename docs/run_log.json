@@ -320,5 +320,765 @@
   "mode": "live",
   "kind": null,
   "run_id": "41001195146"
+ },
+ {
+  "when": "2026-10-30 04:40 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "41003891297"
+ },
+ {
+  "when": "2026-10-30 15:34 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41081566790"
+ },
+ {
+  "when": "2026-10-30 21:54 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "41134221717"
+ },
+ {
+  "when": "2026-11-02 15:40 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41473541693"
+ },
+ {
+  "when": "2026-11-02 21:57 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41532744864"
+ },
+ {
+  "when": "2026-11-03 15:29 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41663982380"
+ },
+ {
+  "when": "2026-11-03 22:01 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41726827199"
+ },
+ {
+  "when": "2026-11-04 15:37 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41859179139"
+ },
+ {
+  "when": "2026-11-04 22:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "41921326866"
+ },
+ {
+  "when": "2026-11-05 15:40 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42057066184"
+ },
+ {
+  "when": "2026-11-05 22:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42117640700"
+ },
+ {
+  "when": "2026-11-06 15:30 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42243325489"
+ },
+ {
+  "when": "2026-11-06 21:56 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "42300543980"
+ },
+ {
+  "when": "2026-11-09 15:41 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42646835230"
+ },
+ {
+  "when": "2026-11-09 22:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42707748432"
+ },
+ {
+  "when": "2026-11-10 21:03 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42900949563"
+ },
+ {
+  "when": "2026-11-11 01:19 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "42937825057"
+ },
+ {
+  "when": "2026-11-11 21:36 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43104178038"
+ },
+ {
+  "when": "2026-11-12 02:20 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43140417511"
+ },
+ {
+  "when": "2026-11-12 21:38 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43311867172"
+ },
+ {
+  "when": "2026-11-13 01:55 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43348162284"
+ },
+ {
+  "when": "2026-11-13 21:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "43506620306"
+ },
+ {
+  "when": "2026-11-14 01:30 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43540795736"
+ },
+ {
+  "when": "2026-11-16 23:33 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "43980081340"
+ },
+ {
+  "when": "2026-11-17 03:58 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44013756974"
+ },
+ {
+  "when": "2026-11-17 22:41 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44192255398"
+ },
+ {
+  "when": "2026-11-18 02:57 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44226823890"
+ },
+ {
+  "when": "2026-11-18 22:24 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44410899804"
+ },
+ {
+  "when": "2026-11-19 02:40 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44445707966"
+ },
+ {
+  "when": "2026-11-19 22:30 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44628860129"
+ },
+ {
+  "when": "2026-11-20 02:24 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "44660300397"
+ },
+ {
+  "when": "2026-11-20 22:00 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "44824988370"
+ },
+ {
+  "when": "2026-11-21 02:26 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "44855721745"
+ },
+ {
+  "when": "2026-11-24 01:56 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45308498051"
+ },
+ {
+  "when": "2026-11-24 05:22 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45332731762"
+ },
+ {
+  "when": "2026-11-24 23:40 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45511712643"
+ },
+ {
+  "when": "2026-11-25 04:18 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45545665450"
+ },
+ {
+  "when": "2026-11-25 23:22 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45720642879"
+ },
+ {
+  "when": "2026-11-26 03:39 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45750085032"
+ },
+ {
+  "when": "2026-11-26 23:21 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45910303211"
+ },
+ {
+  "when": "2026-11-27 03:41 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "45935445307"
+ },
+ {
+  "when": "2026-11-27 23:00 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46079766935"
+ },
+ {
+  "when": "2026-11-28 03:22 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46102401125"
+ },
+ {
+  "when": "2026-12-01 05:11 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46580952819"
+ },
+ {
+  "when": "2026-12-01 09:59 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46621853216"
+ },
+ {
+  "when": "2026-12-02 12:44 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46883835281"
+ },
+ {
+  "when": "2026-12-02 16:15 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46923547791"
+ },
+ {
+  "when": "2026-12-02 16:52 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "46929144018"
+ },
+ {
+  "when": "2026-12-03 16:56 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "47156199067"
+ },
+ {
+  "when": "2026-12-03 17:09 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "47158685674"
+ },
+ {
+  "when": "2026-12-03 17:15 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "47159546830"
+ },
+ {
+  "when": "2026-12-03 17:52 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "47166736635"
+ },
+ {
+  "when": "2026-12-03 21:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "47201957502"
+ },
+ {
+  "when": "2026-12-04 10:43 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "47318242556"
+ },
+ {
+  "when": "2026-12-04 22:14 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "full",
+  "run_id": "47435885975"
+ },
+ {
+  "when": "2026-12-05 02:58 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "47470358312"
+ },
+ {
+  "when": "2026-12-08 03:52 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "47981838305"
+ },
+ {
+  "when": "2026-12-08 07:11 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "48008116628"
+ },
+ {
+  "when": "2026-12-09 01:02 UTC",
+  "status": "ok",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": null,
+  "mode": "live",
+  "kind": "fast",
+  "run_id": "48200887543"
+ },
+ {
+  "when": "2026-12-09 05:54 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48239312425"
+ },
+ {
+  "when": "2026-12-10 05:18 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48478296052"
+ },
+ {
+  "when": "2026-12-10 09:46 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48517745024"
+ },
+ {
+  "when": "2026-12-11 07:20 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48735375319"
+ },
+ {
+  "when": "2026-12-11 10:58 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48768342560"
+ },
+ {
+  "when": "2026-12-12 07:16 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48945983722"
+ },
+ {
+  "when": "2026-12-12 11:13 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "48967287788"
+ },
+ {
+  "when": "2026-12-15 11:44 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49531944281"
+ },
+ {
+  "when": "2026-12-15 15:28 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49576085751"
+ },
+ {
+  "when": "2026-12-16 07:13 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49741505639"
+ },
+ {
+  "when": "2026-12-16 09:32 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49764666848"
+ },
+ {
+  "when": "2026-12-16 22:24 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49919913264"
+ },
+ {
+  "when": "2026-12-17 01:49 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "49953754700"
+ },
+ {
+  "when": "2026-12-17 19:23 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "50137241546"
+ },
+ {
+  "when": "2026-12-18 00:43 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "50194774909"
+ },
+ {
+  "when": "2026-12-18 19:19 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "50369693454"
+ },
+ {
+  "when": "2026-12-19 00:38 UTC",
+  "status": "failed",
+  "skipped": 0,
+  "skipped_tickers": [],
+  "error": "Failed during: tests",
+  "mode": "live",
+  "kind": null,
+  "run_id": "50419325408"
  }
 ]
