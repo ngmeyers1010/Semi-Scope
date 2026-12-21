@@ -87,7 +87,7 @@ def steps(data: dict, ticker: str | None = None) -> list[dict] | None:
         cmp = explain.compare(rec, nxt, factors)
         out.append({"title": f"4. Why it beats #{int(nxt['rank'])} {nxt['ticker']}", "body": cmp["sentence"]})
     out.append({"title": "5. Do it yourself in pandas",
-                "body": "Run this next to docs/data.json (after `python run.py --demo`). It should print the same score.",
+                "body": "Run this next to docs/data.json (after `python run.py --demo`). It should print the same score, give or take a hundredth: data.json keeps the stats rounded.",
                 "code": snippet(t), "expect": f"{rec['score']:.2f}"})
     return out
 

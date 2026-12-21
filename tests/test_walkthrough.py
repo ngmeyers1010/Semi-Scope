@@ -49,7 +49,9 @@ def test_snippet_prints_the_stored_score(data, tmp_path, monkeypatch):
     buf = io.StringIO()
     with redirect_stdout(buf):
         exec(s[-1]["code"], {})
-    assert buf.getvalue().strip() == s[-1]["expect"]
+    # data.json stores the raw stats and the z-stats rounded, so redoing the arithmetic from them can land one
+    # hundredth away from the stored score (1.17 vs 1.18) on live data. "Matches to rounding" is the promise.
+    assert abs(float(buf.getvalue().strip()) - float(s[-1]["expect"])) < 0.015
 
 
 def test_hand_made_example():
