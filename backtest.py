@@ -102,7 +102,9 @@ def run_backtest(all_series: dict, px: pd.DataFrame, bench_px: pd.DataFrame,
         bret = (b.iloc[-1] / b.iloc[0] - 1) if len(b) > 1 else pd.Series(dtype=float)
         uni = px.loc[(px.index >= d) & (px.index <= end), ranked.index]
         uret = (uni.iloc[-1] / uni.iloc[0] - 1).mean() if len(uni) > 1 else np.nan
-        stock_rets = (px.loc[end, picks] / px.loc[d, picks] - 1)
+        # each pick's return as the portfolio booked it (same daily path as the equity curve), so a
+        # missing price counts as its last known price and is never NaN (it was for DELL, Nov 2026)
+        stock_rets = (growth.iloc[-1] - 1) if len(path) else pd.Series(0.0, index=picks)
         quarters.append({
             "date": d.strftime("%Y-%m-%d"), "end": end.strftime("%Y-%m-%d"),
             "picks": picks, "pick_returns": {t: float(v) for t, v in stock_rets.items()},
