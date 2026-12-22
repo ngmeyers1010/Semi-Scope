@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-21
 
 ## Since last run
-- Since Dec 8: ANET entered the top 5; AVGO left the top 5; MU fell #2 → #3; AMD fell #21 → #23; AAPL fell #18 → #20; ASML rose #3 → #2; NVDA fell #10 → #17; AMZN fell #18 → #20; GOOGL rose #25 → #23; SHEL rose #14 → #13; HCA rose #10 → #7; IONQ rose #7 → #6; PACS rose #11 → #8; your P&L +$889; paper portfolio +9.7 pts.
+- Up to date: nothing new since Dec 21.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
