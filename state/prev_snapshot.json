@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-22",
+ "asof": "2026-12-23",
  "top": [
   "SMCI",
   "ASML",
@@ -9,21 +9,21 @@
  ],
  "ranks": {
   "MU": 3,
-  "AMD": 23,
+  "AMD": 25,
   "AAPL": 19,
   "ASML": 2,
   "NVDA": 16,
-  "AMZN": 20,
+  "AMZN": 21,
   "GOOGL": 23,
   "SHEL": 13,
-  "HCA": 8,
-  "HD": 21,
-  "IONQ": 6,
-  "BE": 14,
-  "PACS": 9
+  "HCA": 7,
+  "HD": 20,
+  "IONQ": 5,
+  "BE": 13,
+  "PACS": 10
  },
  "price_only": [],
- "pnl": -1019.80458,
- "paper": -0.1721,
+ "pnl": -1530.02786,
+ "paper": -0.19753,
  "alerts": 36
 }

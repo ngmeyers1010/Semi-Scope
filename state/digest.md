@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-23
 
 ## Since last run
-- Since Dec 22: AMD fell #23 → #25; AMZN fell #20 → #21; HCA rose #8 → #7; HD rose #21 → #20; IONQ rose #6 → #5; BE rose #14 → #13; PACS fell #9 → #10; your P&L −$336; 2 new alerts.
+- Since Dec 22: AMD fell #23 → #25; AMZN fell #20 → #21; HCA rose #8 → #7; HD rose #21 → #20; IONQ rose #6 → #5; BE rose #14 → #13; PACS fell #9 → #10; your P&L −$510; paper portfolio −2.5 pts.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
@@ -12,26 +12,26 @@
 - No changes since the last update.
 
 ## What could $1,000 become? (backtest replayed)
-- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,798 to $15,747 after 5 years in 8 of 10 replays (middle: $6,174). After 1 year it was below $1,000 in 8% of replays, and it beat SPY over 5 years in 99%. The worst 1 in 20 replays fell 34% or more at some point. This replays the past; it is not a forecast.
+- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,785 to $15,738 after 5 years in 8 of 10 replays (middle: $6,140). After 1 year it was below $1,000 in 8% of replays. The worst 1 in 20 replays fell 35% or more at some point. This replays the past; it is not a forecast.
 
 ## Drawdowns (backtest)
 - The worst drop (−53%, 2024-06 to 2025-04) took 15 months to get back to the old high; SOXX fell 41% in the same stretch and took 14 months. It spent 32% of all days more than 10% below its previous high.
 
 ## Up/down capture (backtest)
 - Catches 124% of SOXX's up months and 90% of its down months: more of the gains, less of the losses.
-- Catches 201% of SPY's up months and 101% of its down months: bigger swings both ways, but more on the way up.
+- Catches 198% of SPY's up months and 97% of its down months: more of the gains, less of the losses.
 
 ## Questions for this week
 - NVDA fell from #10 to #16 since the 2026-12-01 rebalance. Which stat drove it, and do you think that change will last?
 - ANET joined the top 5 this week (from #6 to #5). Which stat moved it up, and is it the kind of change that lasts a quarter, or a few good days of price?
-- NVDA trades at 9.3× sales, the 1st percentile of its own 5-year range. Is it cheap, or is the market expecting sales to fall?
+- NVDA trades at 8.9× sales, the 1st percentile of its own 5-year range. Is it cheap, or is the market expecting sales to fall?
 - The whole week on one screen: weekly.html on your dashboard.
 
 ## Next rebalance
-- Next rebalance ≈Mar 1 (in 68 days). If it were today: sell STX; buy ANET; 1 of 5 change (21% of the portfolio, ~0.04% cost).
+- Next rebalance ≈Mar 1 (in 68 days). If it were today: sell STX; buy ANET; 1 of 5 change (20% of the portfolio, ~0.04% cost).
 
 ## Group leadership
-- Analog/Power leading (+27% vs SOXX over 3 months), Memory/Storage lagging (-1%); the model's top 10 is 30% Systems.
+- Analog/Power leading (+26% vs SOXX over 3 months), Equipment lagging (-4%); the model's top 10 is 30% Systems.
 
 ## Your stocks
 - MU: Top pick (#3/29)
@@ -49,16 +49,16 @@
 - PACS: Above median (≈#10/29)
 - RVII: Not ranked (unranked)
 - STDN: Not ranked (unranked)
-- AAPL: P/S 10.4x, 95th percentile of its 5-yr range (near its priciest).
-- NVDA: P/S 9.3x, 1st percentile of its 5-yr range (near its cheapest).
-- IONQ: P/S 35.4x, 3rd percentile of its 5-yr range (near its cheapest).
+- AAPL: P/S 10.4x, 94th percentile of its 5-yr range (near its priciest).
+- NVDA: P/S 8.9x, 1st percentile of its 5-yr range (near its cheapest).
+- IONQ: P/S 37.2x, 4th percentile of its 5-yr range (near its cheapest).
 
 ## Paper portfolio (the real test)
-- Since 2026-10-20: -17.2% vs S&P 500 -4.4% → behind by 12.9 pts
+- Since 2026-10-20: -19.8% vs S&P 500 -4.9% → behind by 14.8 pts
 
 ## Is the edge real?
-- Statistically strong: backtest (in-sample) beat SPY by +6.9%/quarter over 60 quarters, t = 3.7.
-- Backtest: Beat SPY in 86% of 1-year windows; worst stretch Apr 2024–Apr 2025 at −45% vs SPY. Expect at least one year like that. Information ratio 1.00 (above 0.5 is good for a stock picker).
+- Statistically strong: backtest (in-sample) beat SPY by +6.9%/quarter over 59 quarters, t = 3.7.
+- Backtest: Beat SPY in 86% of 1-year windows; worst stretch Apr 2024–Apr 2025 at −45% vs SPY. Expect at least one year like that. Information ratio 0.99 (above 0.5 is good for a stock picker).
 
 ## Model health
 - Last 4 quarters' IC -0.113 — the score has NOT been working lately. Be skeptical.
@@ -67,6 +67,6 @@
 - TSM: ≈2027-01-15 (in 23 days)
 
 ## Data
-- 33/39 companies clean; check: HCA, IONQ, PACS, RVII, STDN, WDC
+- 0/39 companies clean; check: AAPL, ADI, AMAT, AMD, AMZN, ANET
 
 _Research tool, not financial advice._
