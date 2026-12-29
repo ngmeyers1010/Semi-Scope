@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-28
 
 ## Since last run
-- Since Dec 24: NVDA fell #16 → #17; GOOGL fell #24 → #25; PACS fell #9 → #11; your P&L +$160.
+- Up to date: nothing new since Dec 28.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
@@ -55,7 +55,7 @@
 - IONQ: P/S 33.6x, 3rd percentile of its 5-yr range (near its cheapest).
 
 ## Paper portfolio (the real test)
-- Since 2026-10-20: -18.6% vs S&P 500 -3.6% → behind by 15.0 pts
+- Since 2026-10-20: -18.6% vs S&P 500 -3.6% → behind by 14.9 pts
 
 ## Is the edge real?
 - Statistically strong: backtest (in-sample) beat SPY by +6.8%/quarter over 60 quarters, t = 3.7.
