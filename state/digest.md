@@ -1,7 +1,7 @@
 # SemiScope digest — 2026-12-29
 
 ## Since last run
-- Since Dec 28: AAPL fell #18 → #19; GOOGL rose #25 → #24; HD fell #18 → #19; PACS fell #11 → #14; your P&L −$320; paper portfolio −1.6 pts.
+- Up to date: nothing new since Dec 29.
 
 ## Cycle: Upswing
 - Sales growing and accelerating — the sweet spot for chip stocks.
@@ -12,7 +12,7 @@
 - No changes since the last update.
 
 ## What could $1,000 become? (backtest replayed)
-- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,779 to $15,738 after 5 years in 8 of 10 replays (middle: $6,137). After 1 year it was below $1,000 in 8% of replays, and it beat SPY over 5 years in 99%. The worst 1 in 20 replays fell 35% or more at some point. This replays the past; it is not a forecast.
+- Replaying the backtest's 60 quarters in random 1-year blocks, $1,000 became $2,791 to $15,747 after 5 years in 8 of 10 replays (middle: $6,163). After 1 year it was below $1,000 in 8% of replays. The worst 1 in 20 replays fell 34% or more at some point. This replays the past; it is not a forecast.
 
 ## Drawdowns (backtest)
 - The worst drop (−53%, 2024-06 to 2025-04) took 15 months to get back to the old high; SOXX fell 41% in the same stretch and took 14 months. It spent 32% of all days more than 10% below its previous high.
@@ -24,14 +24,14 @@
 ## Questions for this week
 - NVDA fell from #10 to #17 since the 2026-12-01 rebalance. Which stat drove it, and do you think that change will last?
 - STX joined the top 5 this week (from #6 to #5). Which stat moved it up, and is it the kind of change that lasts a quarter, or a few good days of price?
-- NVDA trades at 9.3× sales, the 1st percentile of its own 5-year range. Is it cheap, or is the market expecting sales to fall?
+- NVDA trades at 9.4× sales, the 2nd percentile of its own 5-year range. Is it cheap, or is the market expecting sales to fall?
 - The whole week on one screen: weekly.html on your dashboard.
 
 ## Next rebalance
 - Next rebalance ≈Mar 1 (in 62 days). If it were today: the same 5 picks, trimmed back to equal weights (1% of the portfolio, ~0.00% cost).
 
 ## Group leadership
-- Analog/Power leading (+24% vs SOXX over 3 months), Equipment lagging (-7%); the model's top 10 is 30% Systems.
+- Analog/Power leading (+22% vs SOXX over 3 months), Equipment lagging (-7%); the model's top 10 is 30% Systems.
 
 ## Your stocks
 - MU: Top pick (#3/29)
@@ -50,15 +50,15 @@
 - RVII: Not ranked (unranked)
 - STDN: Not ranked (unranked)
 - AAPL: P/S 10.4x, 95th percentile of its 5-yr range (near its priciest).
-- NVDA: P/S 9.3x, 1st percentile of its 5-yr range (near its cheapest).
+- NVDA: P/S 9.4x, 2nd percentile of its 5-yr range (near its cheapest).
 - AMZN: P/S 3.7x, 91st percentile of its 5-yr range (near its priciest).
-- IONQ: P/S 36.4x, 4th percentile of its 5-yr range (near its cheapest).
+- IONQ: P/S 33.6x, 3rd percentile of its 5-yr range (near its cheapest).
 
 ## Paper portfolio (the real test)
-- Since 2026-10-20: -20.2% vs S&P 500 -4.0% → behind by 16.2 pts
+- Since 2026-10-20: -18.6% vs S&P 500 -3.6% → behind by 14.9 pts
 
 ## Is the edge real?
-- Statistically strong: backtest (in-sample) beat SPY by +6.8%/quarter over 60 quarters, t = 3.7.
+- Statistically strong: backtest (in-sample) beat SPY by +6.9%/quarter over 59 quarters, t = 3.7.
 - Backtest: Beat SPY in 86% of 1-year windows; worst stretch Apr 2024–Apr 2025 at −45% vs SPY. Expect at least one year like that. Information ratio 0.99 (above 0.5 is good for a stock picker).
 
 ## Model health
@@ -70,6 +70,6 @@
 - ASML (yours): ≈2027-01-28 (in 30 days)
 
 ## Data
-- 33/39 companies clean; check: HCA, IONQ, PACS, RVII, STDN, WDC
+- 0/39 companies clean; check: AAPL, ADI, AMAT, AMD, AMZN, ANET
 
 _Research tool, not financial advice._
