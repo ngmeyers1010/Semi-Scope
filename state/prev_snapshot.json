@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-30",
+ "asof": "2026-12-31",
  "top": [
   "SMCI",
   "ASML",
@@ -14,16 +14,16 @@
   "ASML": 2,
   "NVDA": 18,
   "AMZN": 21,
-  "GOOGL": 26,
+  "GOOGL": 25,
   "SHEL": 14,
-  "HCA": 13,
-  "HD": 21,
-  "IONQ": 7,
-  "BE": 10,
-  "PACS": 15
+  "HCA": 11,
+  "HD": 19,
+  "IONQ": 5,
+  "BE": 11,
+  "PACS": 14
  },
  "price_only": [],
- "pnl": -1598.35152,
- "paper": -0.20163,
- "alerts": 35
+ "pnl": -1734.87738,
+ "paper": -0.20889,
+ "alerts": 36
 }
